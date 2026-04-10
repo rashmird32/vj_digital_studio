@@ -1,0 +1,25 @@
+<svg width="180" height="60" viewBox="0 0 300 100" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Gradient -->
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6D28D9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2563EB;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- VJ Icon -->
+  <text x="10" y="60" font-size="50" font-family="Poppins, sans-serif" font-weight="700" fill="url(#grad)">
+    VJ
+  </text>
+
+  <!-- Text -->
+  <text x="90" y="50" font-size="20" font-family="Poppins, sans-serif" fill="#0F172A">
+    DIGITAL
+  </text>
+
+  <text x="90" y="75" font-size="14" font-family="Inter, sans-serif" fill="#555">
+    STUDIO
+  </text>
+
+</svg>

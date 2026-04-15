@@ -35,12 +35,12 @@ https://github.com/rashmird32/vj_digital_studio
 ---
 
 ## 📸 Screenshots
-<p align="center">
+
 <img width="1366" height="768" alt="Screenshot (3)" src="https://github.com/user-attachments/assets/2dc24db9-f222-45fc-9a38-008265e7148b" />
-<em>Homepage UI</em>
+
 <img width="1366" height="768" alt="Screenshot (4)" src="https://github.com/user-attachments/assets/0076fdb1-0fcb-4318-89ee-34dec58ae250" />
-<em>Services</em>
-</p>
+
+
 
 <img width="1366" height="768" alt="Screenshot (5)" src="https://github.com/user-attachments/assets/a46f22f1-405b-4690-a56e-fa9d99dd713f" />
 <img width="1366" height="768" alt="Screenshot (6)" src="https://github.com/user-attachments/assets/6da91dde-072c-491c-a1ad-675c67c88df5" />
